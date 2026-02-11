@@ -1,17 +1,23 @@
-# Welcome to MkDocs
+# Документация TaskTracker
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+Добро пожаловать в документацию проекта **TaskTracker** — системы для управления задачами и рабочими процессами.
 
-## Commands
+TaskTracker предназначен для:
+- планирования задач;
+- распределения ответственности между исполнителями;
+- отслеживания статуса выполнения;
+- интеграции с внешними системами через API.
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+## Для кого эта документация
 
-## Project layout
+Данная документация будет полезна:
+- **пользователям**, которые работают с задачами;
+- **разработчикам**, которые хотят развернуть систему локально;
+- **интеграторам**, использующим API TaskTracker.
 
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+## Структура документации
+
+-  **Руководство пользователя** — как работать с задачами
+-  **Справочник API** — описание REST-интерфейсов
+-  **Для разработчиков** — установка и настройка среды
+
